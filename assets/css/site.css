@@ -78,6 +78,8 @@ main:focus { outline: none; }
 .home-content .news-list { list-style: none; margin: 0; padding: 0; }
 .news-item { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 10px; padding: 2px 0; line-height: 1.4; }
 .news-item time { color: var(--site-muted); font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
+.news-item .news-conference-logo { display: inline-block; width: auto; height: 1.4em; margin: 0 3px; vertical-align: middle; }
+.news-item .news-venue { color: inherit; }
 .home-page .publications ol.bibliography { margin: 0 0 24px; }
 .home-page .publications ol.bibliography li { padding: 18px 0; }
 .home-page .publications ol.bibliography li:first-child { padding-top: 0; }
