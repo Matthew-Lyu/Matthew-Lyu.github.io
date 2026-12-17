@@ -46,6 +46,8 @@ main:focus { outline: none; }
 .site-nav-link.is-active::after { position: absolute; bottom: 0; right: 0; left: 0; height: 2px; background: currentColor; content: ""; }
 .home-page .wrapper { box-sizing: border-box; width: 100%; max-width: 1040px; padding: 24px 20px 0; margin: 0 auto; font-size: 19px; line-height: 1.4; }
 .home-page .home-content { float: none; width: auto; padding-top: 0; }
+.home-page .visitor-map { width: 400px; max-width: 100%; margin: 32px auto 24px; text-align: center; }
+.home-page .visitor-map iframe, .home-page .visitor-map img { max-width: 100%; }
 .profile-intro { display: grid; grid-template-columns: 240px minmax(0, 1fr); align-items: center; gap: 30px; margin-bottom: 24px; font-family: inherit; color: var(--site-ink); }
 .profile-portrait { grid-column: 1; grid-row: 1; }
 .profile-summary { grid-column: 2; grid-row: 1; }

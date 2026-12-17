@@ -1,5 +1,5 @@
 <div id="preprints"></div>
-<h2 class="preprints-heading">Preprints</h2>
+<h2 class="preprints-heading">Publications</h2>
 <!-- <p class="author-note"><sup>*</sup> Equal contribution. <sup>†</sup> Corresponding author.</p> -->
 
 <div class="publications">
