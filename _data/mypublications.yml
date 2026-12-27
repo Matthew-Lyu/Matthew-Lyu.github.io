@@ -19,3 +19,11 @@ main:
     image: ./assets/img/replicateanyscene_teaser.png
     github: "https://github.com/xiac20/ReplicateAnyScene"
     notes: Co-Author
+
+  - title: "Towards Agentic Embodied Intelligence"
+    authors: "AEI Team"
+    conference_short: arXiv
+    conference: arXiv preprint, 2026
+    pdf: "https://arxiv.org/abs/2611.40518"
+    page: "https://agenticei.github.io/AEI-Survey-page/"
+    image: ./assets/img/aei-survey-teaser.png
