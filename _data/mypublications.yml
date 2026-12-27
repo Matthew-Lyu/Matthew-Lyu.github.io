@@ -27,3 +27,5 @@ main:
     pdf: "https://arxiv.org/abs/2611.40518"
     page: "https://agenticei.github.io/AEI-Survey-page/"
     image: ./assets/img/aei-survey-teaser.png
+    image_aspect_ratio: "1980 / 999"
+    notes: Co-Author

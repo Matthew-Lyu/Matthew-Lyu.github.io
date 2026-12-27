@@ -11,7 +11,7 @@
 <div class="pub-row">
   <div class="col-sm-3 abbr publication-preview">
     {% if link.image %}
-    <img src="{{ link.image | replace_first: './', '/' | relative_url }}" class="teaser img-fluid z-depth-1" alt="{{ link.title }} teaser">
+    <img src="{{ link.image | replace_first: './', '/' | relative_url }}" class="teaser img-fluid z-depth-1"{% if link.image_aspect_ratio %} style="aspect-ratio: {{ link.image_aspect_ratio }}; object-fit: contain; background: #fff;"{% endif %} alt="{{ link.title }} teaser">
     {% if link.conference_short %}
     <abbr class="badge">{{ link.conference_short }}</abbr>
     {% endif %}
