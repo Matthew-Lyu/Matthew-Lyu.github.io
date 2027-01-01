@@ -17,10 +17,6 @@ layout: base
         </div>
 
         <div class="profile-contact">
-        {% if site.location %}
-        <div class="profile-location"><i class="fas fa-location-dot profile-contact-icon" aria-hidden="true"></i><span>{{ site.location }}</span></div>
-        {% endif %}
-
         {% if site.email %}
         <div class="profile-email"><i class="fas fa-envelope profile-contact-icon" aria-hidden="true"></i><span>{{ site.email }}</span></div>
         {% endif %}
@@ -45,6 +41,10 @@ layout: base
         </a>
         {% endif %}
 
+        <button class="wechat-trigger" type="button" popovertarget="wechat-qr" aria-label="WeChat: show QR code">
+          <i class="fab fa-weixin" aria-hidden="true"></i><span>WeChat</span>
+        </button>
+
         {% comment %}
         {% if site.linkedin %}
         <a href="{{ site.linkedin }}" target="_blank" rel="noopener" title="LinkedIn">
@@ -68,3 +68,8 @@ layout: base
 
       </section>
     </main>
+    <div id="wechat-qr" class="wechat-popover" popover aria-labelledby="wechat-title">
+      <button class="wechat-close" type="button" popovertarget="wechat-qr" popovertargetaction="hide" aria-label="Close WeChat QR code">&times;</button>
+      <h2 id="wechat-title">WeChat</h2>
+      <img src="{{ '/assets/img/wechat-qr.jpg' | relative_url }}" alt="Scan this QR code in WeChat to add Weichen Lyu" width="888" height="1131" loading="lazy">
+    </div>
